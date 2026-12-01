@@ -1,0 +1,8 @@
+# Repositório público exclusivo da sessão de evidência sintética.
+# Sem segredos, sem dados reais, sem código do projeto Controle de Demandas.
+# Objetivo: ver no Coolify, sem implantar, a rede própria do recurso (V1)
+# e a definição gerada a partir do Git (V2).
+services:
+  web:
+    # Imagem oficial do nginx, ramo estável, com versão e digest fixos.
+    image: nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
